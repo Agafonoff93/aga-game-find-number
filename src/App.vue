@@ -1,11 +1,9 @@
-<script setup></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <div>
+    <h1>Добро пожаловать в Aga Game!</h1>
+    <router-link to="/game">
+      <button>Начать игру</button>
+    </router-link>
+    <router-view />
+  </div>
 </template>
-
-<style scoped></style>
